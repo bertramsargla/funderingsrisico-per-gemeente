@@ -4,6 +4,7 @@ type: dataset
 title: "Funderingsrisico per gemeente: panden van vóór 1970 op kwetsbare bodem (Foundation risk per Dutch municipality)"
 version: "1.0.0"
 date-released: "2026-12-18"
+doi: "10.5281/zenodo.25397890"
 authors:
   - name: "HuisFeiten (BSI OÜ)"
     email: "info@huisfeiten.nl"

@@ -1,5 +1,7 @@
 # Funderingsrisico per gemeente
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25397890.svg)](https://doi.org/10.5281/zenodo.25397890)
+
 Panden van vóór 1970 op een voor funderingen kwetsbare bodem, per Nederlandse gemeente.
 *English version below.*
 
