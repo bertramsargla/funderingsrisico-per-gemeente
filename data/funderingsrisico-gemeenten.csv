@@ -1,0 +1,356 @@
+municipality,province,rvo_classification,postcodes,buildings,buildings_pre1970,pre1970_vulnerable_area,pre1970_not_vulnerable_area,pre1970_urban_area,pre1970_municipal_map_area,pct_buildings_pre1970_vulnerable,pct_buildings_pre1970_unclassified
+'s-Gravenhage,Zuid-Holland,rvo,13287,159730,87332,505,239,86588,,0.3,54.2
+'s-Hertogenbosch,Noord-Brabant,rvo,3918,85855,33776,866,5552,27358,,1.0,31.9
+Aa en Hunze,Drenthe,rvo,895,20725,7872,0,7872,0,,0.0,0.0
+Aalsmeer,Noord-Holland,rvo,728,20252,6555,2903,0,3652,,14.3,18.0
+Aalten,Gelderland,rvo,840,19436,8564,0,8564,0,,0.0,0.0
+Achtkarspelen,Friesland,rvo,878,20737,6795,576,5319,900,,2.8,4.3
+Alblasserdam,Zuid-Holland,rvo,387,10981,5615,5615,0,0,,51.1,0.0
+Albrandswaard,Zuid-Holland,rvo,514,16006,4065,4065,0,0,,25.4,0.0
+Alkmaar,Noord-Holland,rvo,2913,57840,20455,3724,0,16731,,6.4,28.9
+Almelo,Overijssel,rvo,2143,43633,19493,0,19493,0,,0.0,0.0
+Almere,Flevoland,rvo,5779,109629,1,1,0,0,,0.0,0.0
+Alphen aan den Rijn,Zuid-Holland,rvo,2692,62282,20256,18840,0,1416,,30.2,2.3
+Alphen-Chaam,Noord-Brabant,rvo,317,9216,3128,0,3128,0,,0.0,0.0
+Altena,Noord-Brabant,rvo,1500,40112,13866,11035,0,2831,,27.5,7.1
+Ameland,Friesland,rvo,271,4734,1417,92,1325,0,,1.9,0.0
+Amersfoort,Utrecht,rvo,3543,80502,27370,91,27279,0,,0.1,0.0
+Amstelveen,Noord-Holland,rvo,2006,42692,21240,1014,0,20226,,2.4,47.4
+Amsterdam,Noord-Holland,rvo,18424,182020,108952,1802,0,107150,,1.0,58.9
+Apeldoorn,Gelderland,rvo,4638,107896,43778,0,43778,0,,0.0,0.0
+Appingedam,Groningen,rvo,413,9052,3026,3026,0,0,,33.4,0.0
+Arnhem,Gelderland,rvo,4293,81891,38584,7303,1400,29881,,8.9,36.5
+Assen,Drenthe,rvo,1890,43359,11358,0,11358,0,,0.0,0.0
+Asten,Noord-Brabant,rvo,467,11884,3393,0,3393,0,,0.0,0.0
+Baarle-Nassau,Noord-Brabant,rvo,224,7222,2303,0,2303,0,,0.0,0.0
+Baarn,Utrecht,rvo,711,16593,9489,92,1133,8264,,0.6,49.8
+Barendrecht,Zuid-Holland,rvo,815,27034,4614,4614,0,0,,17.1,0.0
+Barneveld,Gelderland,rvo,1329,41317,12499,0,12499,0,,0.0,0.0
+Beek,Limburg,rvo,409,9777,5157,0,5157,0,,0.0,0.0
+Beekdaelen,Limburg,rvo,1094,23299,11210,0,9874,1336,,0.0,5.7
+Beemster,Noord-Holland,rvo,286,7409,2756,2756,0,0,,37.2,0.0
+Beesel,Limburg,rvo,335,10282,3717,252,3186,279,,2.5,2.7
+Berg en Dal,Gelderland,rvo,1051,25708,10178,3211,5757,1210,,12.5,4.7
+Bergeijk,Noord-Brabant,rvo,504,15438,4680,0,4680,0,,0.0,0.0
+Bergen (L.),Limburg,rvo,392,9711,4137,1387,2750,0,,14.3,0.0
+Bergen (NH.),Noord-Holland,rvo,934,24779,11655,601,5234,5820,,2.4,23.5
+Bergen op Zoom,Noord-Brabant,rvo,1773,42683,16860,151,2062,14647,,0.4,34.3
+Berkelland,Gelderland,rvo,1552,34170,15911,0,15911,0,,0.0,0.0
+Bernheze,Noord-Brabant,rvo,846,22374,6906,0,6906,0,,0.0,0.0
+Best,Noord-Brabant,rvo,785,18837,6251,0,6251,0,,0.0,0.0
+Beuningen,Gelderland,rvo,687,16271,3773,3773,0,0,,23.2,0.0
+Beverwijk,Noord-Holland,rvo,982,23942,11862,37,1555,10270,,0.2,42.9
+Bladel,Noord-Brabant,rvo,549,15398,4183,0,4183,0,,0.0,0.0
+Blaricum,Noord-Holland,rvo,383,7874,2554,30,2485,39,,0.4,0.5
+Bloemendaal,Noord-Holland,rvo,730,13376,8929,0,1433,7496,,0.0,56.0
+Bodegraven-Reeuwijk,Zuid-Holland,rvo,853,23487,9633,9612,0,21,,40.9,0.1
+Boekel,Noord-Brabant,rvo,259,7362,1799,0,1799,0,,0.0,0.0
+Borger-Odoorn,Drenthe,rvo,797,22049,8779,0,8779,0,,0.0,0.0
+Borne,Overijssel,rvo,666,14952,4146,0,4146,0,,0.0,0.0
+Borsele,Zeeland,rvo,878,16956,6458,6458,0,0,,38.1,0.0
+Boxmeer,Noord-Brabant,rvo,836,21799,6985,1331,3754,1900,,6.1,8.7
+Boxtel,Noord-Brabant,rvo,814,19990,6985,0,6985,0,,0.0,0.0
+Breda,Noord-Brabant,rvo,3970,103927,50823,61,50762,0,,0.1,0.0
+Brielle,Zuid-Holland,rvo,411,11442,4713,4713,0,0,,41.2,0.0
+Bronckhorst,Gelderland,rvo,1308,32338,15983,3569,10716,1698,,11.0,5.3
+Brummen,Gelderland,rvo,699,19099,8660,977,4903,2780,,5.1,14.6
+Brunssum,Limburg,rvo,792,17985,9827,0,261,9566,,0.0,53.2
+Bunnik,Utrecht,rvo,433,10525,3989,3989,0,0,,37.9,0.0
+Bunschoten,Utrecht,rvo,518,12364,3829,1936,84,1809,,15.7,14.6
+Buren,Gelderland,rvo,786,19403,7919,7919,0,0,,40.8,0.0
+Capelle aan den IJssel,Zuid-Holland,rvo,1151,25242,5649,577,0,5072,,2.3,20.1
+Castricum,Noord-Holland,rvo,935,24415,11677,415,1782,9480,,1.7,38.8
+Coevorden,Drenthe,rvo,1216,26400,8973,0,8973,0,,0.0,0.0
+Cranendonck,Noord-Brabant,rvo,635,16538,5091,0,5091,0,,0.0,0.0
+Cuijk,Noord-Brabant,rvo,658,16674,5109,4239,870,0,,25.4,0.0
+Culemborg,Gelderland,rvo,761,17887,5052,5052,0,0,,28.2,0.0
+Dalfsen,Overijssel,rvo,828,24167,8083,918,5686,1479,,3.8,6.1
+Dantumadiel,Friesland,rvo,560,13484,4646,196,4450,0,,1.5,0.0
+De Bilt,Utrecht,rvo,1235,26681,15188,740,14277,171,,2.8,0.6
+De Fryske Marren,Friesland,rvo,1791,38521,13017,3939,5409,3669,,10.2,9.5
+De Ronde Venen,Utrecht,rvo,1155,29860,9890,5433,0,4457,,18.2,14.9
+De Wolden,Drenthe,rvo,788,19147,6236,0,6236,0,,0.0,0.0
+Delft,Zuid-Holland,rvo,2679,34877,15878,15878,0,0,,45.5,0.0
+Delfzijl,Groningen,rvo,957,20053,6555,6030,141,384,,30.1,1.9
+Den Helder,Noord-Holland,rvo,1585,40857,21395,19,1296,20080,,0.0,49.1
+Deurne,Noord-Brabant,rvo,941,23740,7609,0,7609,0,,0.0,0.0
+Deventer,Overijssel,rvo,2847,60855,26881,1526,5565,19790,,2.5,32.5
+Diemen,Noord-Holland,rvo,680,11026,2567,814,0,1753,,7.4,15.9
+Dinkelland,Overijssel,rvo,955,18497,5895,0,5895,0,,0.0,0.0
+Doesburg,Gelderland,rvo,338,7270,3090,119,2,2969,,1.6,40.8
+Doetinchem,Gelderland,rvo,1615,37479,14925,1530,6062,7333,,4.1,19.6
+Dongen,Noord-Brabant,rvo,692,17466,5615,64,5551,0,,0.4,0.0
+Dordrecht,Zuid-Holland,rvo,2289,63021,31044,31044,0,0,,49.3,0.0
+Drechterland,Noord-Holland,rvo,480,12740,4251,4251,0,0,,33.4,0.0
+Drimmelen,Noord-Brabant,rvo,722,21058,8446,1873,4779,1794,,8.9,8.5
+Dronten,Flevoland,rvo,1082,24948,4195,4195,0,0,,16.8,0.0
+Druten,Gelderland,rvo,498,11538,3394,3394,0,0,,29.4,0.0
+Duiven,Gelderland,rvo,640,15649,2273,2273,0,0,,14.5,0.0
+Echt-Susteren,Limburg,rvo,938,20976,9026,1239,4585,3202,,5.9,15.3
+Edam-Volendam,Noord-Holland,rvo,1068,21136,8025,1772,0,6253,,8.4,29.6
+Ede,Gelderland,rvo,2736,72428,25710,10,25700,0,,0.0,0.0
+Eemnes,Utrecht,rvo,236,7299,915,369,546,0,,5.1,0.0
+Eersel,Noord-Brabant,rvo,572,14145,3606,0,3606,0,,0.0,0.0
+Eijsden-Margraten,Limburg,rvo,716,15740,6749,330,5184,1235,,2.1,7.8
+Eindhoven,Noord-Brabant,rvo,5548,133421,73861,0,73861,0,,0.0,0.0
+Elburg,Gelderland,rvo,641,16911,6263,539,3595,2129,,3.2,12.6
+Emmen,Drenthe,rvo,3251,74065,31853,0,31853,0,,0.0,0.0
+Enkhuizen,Noord-Holland,rvo,519,11345,4301,4301,0,0,,37.9,0.0
+Enschede,Overijssel,rvo,4147,91436,40840,0,40840,0,,0.0,0.0
+Epe,Gelderland,rvo,1058,25851,11340,77,11263,0,,0.3,0.0
+Ermelo,Gelderland,rvo,746,24046,8944,3,8941,0,,0.0,0.0
+Etten-Leur,Noord-Brabant,rvo,964,30229,7600,25,7575,0,,0.1,0.0
+Geertruidenberg,Noord-Brabant,rvo,592,15313,5620,165,555,4900,,1.1,32.0
+Geldrop-Mierlo,Noord-Brabant,rvo,1037,26756,10910,0,10910,0,,0.0,0.0
+Gemert-Bakel,Noord-Brabant,rvo,892,22476,6394,0,6394,0,,0.0,0.0
+Gennep,Limburg,rvo,514,15889,4899,677,2138,2084,,4.3,13.1
+Gilze en Rijen,Noord-Brabant,rvo,650,19885,6849,0,6849,0,,0.0,0.0
+Goeree-Overflakkee,Zuid-Holland,rvo,1293,42922,17508,15296,2163,49,,35.6,0.1
+Goes,Zeeland,rvo,1178,25684,9884,9884,0,0,,38.5,0.0
+Goirle,Noord-Brabant,rvo,582,15820,4880,0,4880,0,,0.0,0.0
+Gooise Meren,Noord-Holland,rvo,1846,36879,27334,2557,748,24029,,6.9,65.2
+Gorinchem,Zuid-Holland,rvo,1051,19195,5907,5907,0,0,,30.8,0.0
+Gouda,Zuid-Holland,rvo,2020,34957,12829,277,0,12552,,0.8,35.9
+Grave,Noord-Brabant,rvo,395,8422,2883,176,1268,1439,,2.1,17.1
+Groningen,Groningen,rvo,6422,99598,46450,27664,1560,17226,,27.8,17.3
+Gulpen-Wittem,Limburg,rvo,461,9555,5084,0,5084,0,,0.0,0.0
+Haaksbergen,Overijssel,rvo,681,18058,7143,0,7143,0,,0.0,0.0
+Haaren,Noord-Brabant,rvo,431,10965,3606,0,3606,0,,0.0,0.0
+Haarlem,Noord-Holland,rvo,4080,82746,58765,548,100,58117,,0.7,70.2
+Haarlemmermeer,Noord-Holland,rvo,3569,86939,21860,11801,0,10059,,13.6,11.6
+Halderberge,Noord-Brabant,rvo,854,23335,8739,1323,3585,3831,,5.7,16.4
+Hardenberg,Overijssel,rvo,1765,42859,17443,927,14438,2078,,2.2,4.8
+Harderwijk,Gelderland,rvo,1195,27738,10312,0,1805,8507,,0.0,30.7
+Hardinxveld-Giessendam,Zuid-Holland,rvo,362,11381,3897,3897,0,0,,34.2,0.0
+Harlingen,Friesland,rvo,517,11483,4343,4343,0,0,,37.8,0.0
+Hattem,Gelderland,rvo,368,8275,3662,271,783,2608,,3.3,31.5
+Heemskerk,Noord-Holland,rvo,914,22966,8322,59,512,7751,,0.3,33.7
+Heemstede,Noord-Holland,rvo,796,15114,10570,13,1199,9358,,0.1,61.9
+Heerde,Gelderland,rvo,520,13970,6600,721,5879,0,,5.2,0.0
+Heerenveen,Friesland,rvo,1718,33328,12619,2283,4182,6154,,6.9,18.5
+Heerhugowaard,Noord-Holland,rvo,1211,32902,6016,6016,0,0,,18.3,0.0
+Heerlen,Limburg,rvo,2438,51318,26633,0,1153,25480,,0.0,49.7
+Heeze-Leende,Noord-Brabant,rvo,430,11699,3902,0,3902,0,,0.0,0.0
+Heiloo,Noord-Holland,rvo,563,14980,6936,243,572,6121,,1.6,40.9
+Hellendoorn,Overijssel,rvo,1011,25027,9744,0,9744,0,,0.0,0.0
+Hellevoetsluis,Zuid-Holland,rvo,793,23571,5496,5486,10,0,,23.3,0.0
+Helmond,Noord-Brabant,rvo,2172,58405,19176,0,19176,0,,0.0,0.0
+Hendrik-Ido-Ambacht,Zuid-Holland,rvo,495,17244,5157,5157,0,0,,29.9,0.0
+Hengelo,Overijssel,rvo,2374,50868,22149,0,22149,0,,0.0,0.0
+Het Hogeland,Groningen,rvo,1762,38151,14739,14739,0,0,,38.6,0.0
+Heumen,Gelderland,rvo,467,12212,2876,1279,1597,0,,10.5,0.0
+Heusden,Noord-Brabant,rvo,1199,30297,10941,2535,8241,165,,8.4,0.5
+Hillegom,Zuid-Holland,rvo,572,13791,6455,0,6442,13,,0.0,0.1
+Hilvarenbeek,Noord-Brabant,rvo,466,12025,3912,0,3912,0,,0.0,0.0
+Hilversum,Noord-Holland,rvo,2409,53390,42577,13,42561,3,,0.0,0.0
+Hoeksche Waard,Zuid-Holland,rvo,1992,56937,22272,22272,0,0,,39.1,0.0
+Hof van Twente,Overijssel,rvo,1089,28730,11051,0,11051,0,,0.0,0.0
+Hollands Kroon,Noord-Holland,rvo,1364,39436,12618,8563,3939,116,,21.7,0.3
+Hoogeveen,Drenthe,rvo,1586,34901,12122,0,12122,0,,0.0,0.0
+Hoorn,Noord-Holland,rvo,1554,40387,7400,7400,0,0,,18.3,0.0
+Horst aan de Maas,Limburg,rvo,1196,30286,11212,2046,8902,264,,6.8,0.9
+Houten,Utrecht,rvo,1146,29673,2380,2380,0,0,,8.0,0.0
+Huizen,Noord-Holland,rvo,1309,24476,9954,754,9090,110,,3.1,0.4
+Hulst,Zeeland,rvo,964,22562,10671,5290,2157,3224,,23.4,14.3
+IJsselstein,Utrecht,rvo,799,17641,2891,2891,0,0,,16.4,0.0
+Kaag en Braassem,Zuid-Holland,rvo,796,20052,6074,6074,0,0,,30.3,0.0
+Kampen,Overijssel,rvo,1316,31027,12230,2442,199,9589,,7.9,30.9
+Kapelle,Zeeland,rvo,370,9137,2909,2909,0,0,,31.8,0.0
+Katwijk,Zuid-Holland,rvo,1594,30636,11545,2463,142,8940,,8.0,29.2
+Kerkrade,Limburg,rvo,1277,28208,13992,0,9367,4625,,0.0,16.4
+Koggenland,Noord-Holland,rvo,575,14676,4522,4522,0,0,,30.8,0.0
+Krimpen aan den IJssel,Zuid-Holland,rvo,584,17122,7920,200,0,7720,,1.2,45.1
+Krimpenerwaard,Zuid-Holland,rvo,1477,38517,17681,11690,0,5991,,30.4,15.6
+Laarbeek,Noord-Brabant,rvo,665,16736,5693,0,5693,0,,0.0,0.0
+Landerd,Noord-Brabant,rvo,424,13003,3716,4,3712,0,,0.0,0.0
+Landgraaf,Limburg,rvo,996,22585,12216,0,1763,10453,,0.0,46.3
+Landsmeer,Noord-Holland,rvo,324,7724,2531,2523,0,8,,32.7,0.1
+Langedijk,Noord-Holland,rvo,711,14600,4438,3372,0,1066,,23.1,7.3
+Lansingerland,Zuid-Holland,rvo,1290,35898,7976,7610,0,366,,21.2,1.0
+Laren,Noord-Holland,rvo,374,8249,5913,0,5913,0,,0.0,0.0
+Leeuwarden,Friesland,rvo,3849,66443,29719,29719,0,0,,44.7,0.0
+Leiden,Zuid-Holland,rvo,3432,55570,27386,1580,0,25806,,2.8,46.4
+Leiderdorp,Zuid-Holland,rvo,665,13871,4994,4994,0,0,,36.0,0.0
+Leidschendam-Voorburg,Zuid-Holland,rvo,2017,31431,16676,2135,78,14463,,6.8,46.0
+Lelystad,Flevoland,rvo,2033,42908,1493,1493,0,0,,3.5,0.0
+Leudal,Limburg,rvo,1150,24362,9405,671,7474,1260,,2.8,5.2
+Leusden,Utrecht,rvo,820,19901,4552,0,4552,0,,0.0,0.0
+Lingewaard,Gelderland,rvo,1178,28570,9139,9139,0,0,,32.0,0.0
+Lisse,Zuid-Holland,rvo,577,14911,5492,73,2042,3377,,0.5,22.6
+Lochem,Gelderland,rvo,1302,28527,12531,136,12395,0,,0.5,0.0
+Loon op Zand,Noord-Brabant,rvo,580,16212,5026,0,5026,0,,0.0,0.0
+Lopik,Utrecht,rvo,358,10376,3481,3481,0,0,,33.5,0.0
+Loppersum,Groningen,rvo,429,8862,3301,3301,0,0,,37.2,0.0
+Losser,Overijssel,rvo,705,15744,5822,0,5822,0,,0.0,0.0
+Maasdriel,Gelderland,rvo,716,18018,6082,6082,0,0,,33.8,0.0
+Maasgouw,Limburg,rvo,734,15657,6807,1139,1141,4527,,7.3,28.9
+Maassluis,Zuid-Holland,rvo,688,15129,4672,4672,0,0,,30.9,0.0
+Maastricht,Limburg,rvo,3030,58462,32747,2097,1275,29375,,3.6,50.2
+Medemblik,Noord-Holland,rvo,1128,27635,8779,8779,0,0,,31.8,0.0
+Meerssen,Limburg,rvo,506,12328,6468,815,2730,2923,,6.6,23.7
+Meierijstad,Noord-Brabant,rvo,2056,59580,18233,0,18233,0,,0.0,0.0
+Meppel,Drenthe,rvo,968,18852,6218,230,4971,1017,,1.2,5.4
+Middelburg,Zeeland,rvo,1576,31351,14770,14770,0,0,,47.1,0.0
+Midden-Delfland,Zuid-Holland,rvo,463,12556,4163,4163,0,0,,33.2,0.0
+Midden-Drenthe,Drenthe,rvo,1100,28346,9580,0,9580,0,,0.0,0.0
+Midden-Groningen,Groningen,rvo,1718,43762,16389,1092,14090,1207,,2.5,2.8
+Mill en Sint Hubert,Noord-Brabant,rvo,395,8720,3333,15,3318,0,,0.2,0.0
+Moerdijk,Noord-Brabant,rvo,1140,29167,10030,10021,0,9,,34.4,0.0
+Molenlanden,Zuid-Holland,rvo,1036,30100,11190,10025,0,1165,,33.3,3.9
+Montferland,Gelderland,rvo,1102,23864,9611,820,7237,1554,,3.4,6.5
+Montfoort,Utrecht,rvo,327,9625,2834,2834,0,0,,29.4,0.0
+Mook en Middelaar,Limburg,rvo,243,5326,1604,253,834,517,,4.8,9.7
+Neder-Betuwe,Gelderland,rvo,595,18639,7083,7083,0,0,,38.0,0.0
+Nederweert,Limburg,rvo,499,12666,3934,0,3934,0,,0.0,0.0
+Nieuwegein,Utrecht,rvo,1737,33063,5065,5058,0,7,,15.3,0.0
+Nieuwkoop,Zuid-Holland,rvo,732,19197,7052,5620,0,1432,,29.3,7.5
+Nijkerk,Gelderland,rvo,1080,28830,10045,376,6516,3153,,1.3,10.9
+Nijmegen,Gelderland,rvo,5250,92319,46983,1233,431,45319,,1.3,49.1
+Nissewaard,Zuid-Holland,rvo,1702,49692,11319,11319,0,0,,22.8,0.0
+Noardeast-Fryslân,Friesland,rvo,1768,34078,13316,11106,1211,999,,32.6,2.9
+Noord-Beveland,Zeeland,rvo,450,10476,3046,2928,0,118,,27.9,1.1
+Noordenveld,Drenthe,rvo,1081,24443,8247,146,8101,0,,0.6,0.0
+Noordoostpolder,Flevoland,rvo,1498,33062,11932,11378,554,0,,34.4,0.0
+Noordwijk,Zuid-Holland,rvo,1284,27420,10417,15,10402,0,,0.1,0.0
+"Nuenen, Gerwen en Nederwetten",Noord-Brabant,rvo,662,15777,3701,0,3701,0,,0.0,0.0
+Nunspeet,Gelderland,rvo,723,21401,7228,61,7167,0,,0.3,0.0
+Oegstgeest,Zuid-Holland,rvo,690,12909,6113,367,6,5740,,2.8,44.5
+Oirschot,Noord-Brabant,rvo,506,14459,4212,0,4212,0,,0.0,0.0
+Oisterwijk,Noord-Brabant,rvo,725,18685,7213,0,7213,0,,0.0,0.0
+Oldambt,Groningen,rvo,1364,29050,12628,2469,3592,6567,,8.5,22.6
+Oldebroek,Gelderland,rvo,608,18009,6877,198,6679,0,,1.1,0.0
+Oldenzaal,Overijssel,rvo,983,20184,7412,0,7412,0,,0.0,0.0
+Olst-Wijhe,Overijssel,rvo,539,13410,5114,3754,1360,0,,28.0,0.0
+Ommen,Overijssel,rvo,552,15092,5166,412,3035,1719,,2.7,11.4
+Oost Gelre,Gelderland,rvo,917,21064,7678,0,7678,0,,0.0,0.0
+Oosterhout,Noord-Brabant,rvo,1344,37022,11113,29,2164,8920,,0.1,24.1
+Ooststellingwerf,Friesland,rvo,815,22270,7518,0,7518,0,,0.0,0.0
+Oostzaan,Noord-Holland,rvo,219,6145,1632,1629,0,3,,26.5,0.0
+Opmeer,Noord-Holland,rvo,288,7527,2015,2015,0,0,,26.8,0.0
+Opsterland,Friesland,rvo,863,22976,8558,1156,7402,0,,5.0,0.0
+Oss,Noord-Brabant,rvo,2513,63097,22677,4404,18265,8,,7.0,0.0
+Oude IJsselstreek,Gelderland,rvo,1245,27980,14214,6139,5241,2834,,21.9,10.1
+Ouder-Amstel,Noord-Holland,rvo,414,8068,3618,523,0,3095,,6.5,38.4
+Oudewater,Utrecht,rvo,258,7199,3029,3029,0,0,,42.1,0.0
+Overbetuwe,Gelderland,rvo,1394,31147,9828,9828,0,0,,31.6,0.0
+Papendrecht,Zuid-Holland,rvo,661,17866,5953,5953,0,0,,33.3,0.0
+Peel en Maas,Limburg,rvo,1222,30529,9124,1292,7413,419,,4.2,1.4
+Pekela,Groningen,rvo,417,9931,3808,0,2272,1536,,0.0,15.5
+Pijnacker-Nootdorp,Zuid-Holland,rvo,1122,32145,6647,6647,0,0,,20.7,0.0
+Purmerend,Noord-Holland,rvo,1838,45317,6819,6819,0,0,,15.0,0.0
+Putten,Gelderland,rvo,574,20194,7314,112,7202,0,,0.6,0.0
+Raalte,Overijssel,rvo,1161,25637,7243,122,7121,0,,0.5,0.0
+Reimerswaal,Zeeland,rvo,721,16288,7044,7044,0,0,,43.2,0.0
+Renkum,Gelderland,rvo,1009,18188,10475,59,2107,8309,,0.3,45.7
+Renswoude,Utrecht,rvo,108,3852,987,0,987,0,,0.0,0.0
+Reusel-De Mierden,Noord-Brabant,rvo,380,10280,2661,0,2661,0,,0.0,0.0
+Rheden,Gelderland,rvo,1461,32344,20243,254,1709,18280,,0.8,56.5
+Rhenen,Utrecht,rvo,463,13106,5791,243,5548,0,,1.9,0.0
+Ridderkerk,Zuid-Holland,rvo,945,23472,10887,10887,0,0,,46.4,0.0
+Rijssen-Holten,Overijssel,rvo,971,23019,7607,0,7607,0,,0.0,0.0
+Rijswijk,Zuid-Holland,rvo,1542,19296,8875,679,0,8196,,3.5,42.5
+Roerdalen,Limburg,rvo,637,15067,6789,0,6789,0,,0.0,0.0
+Roermond,Limburg,rvo,1446,32554,14705,2202,3256,9247,,6.8,28.4
+Roosendaal,Noord-Brabant,rvo,1908,51213,17902,13,3363,14526,,0.0,28.4
+Rotterdam,Zuid-Holland,municipal_map,13951,205459,110299,,,,110299,,53.7
+Rozendaal,Gelderland,rvo,70,1041,681,0,154,527,,0.0,50.6
+Rucphen,Noord-Brabant,rvo,652,17164,5419,0,5419,0,,0.0,0.0
+Schagen,Noord-Holland,rvo,1326,35164,10180,6467,3429,284,,18.4,0.8
+Scherpenzeel,Gelderland,rvo,244,6812,2162,0,2162,0,,0.0,0.0
+Schiedam,Zuid-Holland,rvo,1915,22630,10243,276,0,9967,,1.2,44.0
+Schiermonnikoog,Friesland,rvo,92,1640,748,27,721,0,,1.6,0.0
+Schouwen-Duiveland,Zeeland,rvo,1482,33961,13105,10948,1529,628,,32.2,1.8
+Simpelveld,Limburg,rvo,316,6582,3308,0,3308,0,,0.0,0.0
+Sint Anthonis,Noord-Brabant,rvo,369,9666,3217,0,3217,0,,0.0,0.0
+Sint-Michielsgestel,Noord-Brabant,rvo,802,20337,8498,0,8498,0,,0.0,0.0
+Sittard-Geleen,Limburg,rvo,2738,60109,30639,1952,26839,1848,,3.2,3.1
+Sliedrecht,Zuid-Holland,rvo,511,12200,5660,437,0,5223,,3.6,42.8
+Sluis,Zeeland,rvo,1256,28715,15285,13168,1088,1029,,45.9,3.6
+Smallingerland,Friesland,rvo,1502,34949,11811,279,2948,8584,,0.8,24.6
+Soest,Utrecht,rvo,1170,26425,12211,190,12021,0,,0.7,0.0
+Someren,Noord-Brabant,rvo,575,13539,4435,0,4435,0,,0.0,0.0
+Son en Breugel,Noord-Brabant,rvo,527,11596,3895,0,3895,0,,0.0,0.0
+Stadskanaal,Groningen,rvo,1006,21056,10374,0,10374,0,,0.0,0.0
+Staphorst,Overijssel,rvo,421,10663,3655,209,3435,11,,2.0,0.1
+Stede Broec,Noord-Holland,rvo,470,13513,3024,3024,0,0,,22.4,0.0
+Steenbergen,Noord-Brabant,rvo,761,18302,7893,5290,804,1799,,28.9,9.8
+Steenwijkerland,Overijssel,rvo,1411,34306,15052,3248,10155,1649,,9.5,4.8
+Stein,Limburg,rvo,690,15667,7962,730,965,6267,,4.7,40.0
+Stichtse Vecht,Utrecht,rvo,1646,38807,11498,11185,0,313,,28.8,0.8
+Súdwest-Fryslân,Friesland,rvo,3152,59712,25215,24046,1130,39,,40.3,0.1
+Terneuzen,Zeeland,rvo,1945,41719,20798,18193,2605,0,,43.6,0.0
+Terschelling,Friesland,rvo,211,4779,2268,163,1211,894,,3.4,18.7
+Texel,Noord-Holland,rvo,623,16051,5776,1492,4284,0,,9.3,0.0
+Teylingen,Zuid-Holland,rvo,1036,22840,8204,1692,895,5617,,7.4,24.6
+Tholen,Zeeland,rvo,884,18568,7956,7956,0,0,,42.8,0.0
+Tiel,Gelderland,rvo,1057,25542,9095,9095,0,0,,35.6,0.0
+Tilburg,Noord-Brabant,rvo,4781,126303,52554,0,52554,0,,0.0,0.0
+Tubbergen,Overijssel,rvo,752,15277,4776,0,4776,0,,0.0,0.0
+Twenterand,Overijssel,rvo,870,23295,8207,0,8207,0,,0.0,0.0
+Tynaarlo,Drenthe,rvo,1116,26303,9785,137,9648,0,,0.5,0.0
+Tytsjerksteradiel,Friesland,rvo,893,25260,8664,698,5517,2449,,2.8,9.7
+Uden,Noord-Brabant,rvo,1008,27363,9025,0,9025,0,,0.0,0.0
+Uitgeest,Noord-Holland,rvo,303,8638,2690,2683,7,0,,31.1,0.0
+Uithoorn,Noord-Holland,rvo,808,16298,6294,957,0,5337,,5.9,32.7
+Urk,Flevoland,rvo,401,8869,2283,119,6,2158,,1.3,24.3
+Utrecht,Utrecht,rvo,8313,141343,73780,14067,171,59542,,10.0,42.1
+Utrechtse Heuvelrug,Utrecht,rvo,1396,36431,16981,460,15145,1376,,1.3,3.8
+Vaals,Limburg,rvo,260,5684,2526,0,2526,0,,0.0,0.0
+Valkenburg aan de Geul,Limburg,rvo,451,10233,5486,0,5486,0,,0.0,0.0
+Valkenswaard,Noord-Brabant,rvo,857,21752,8791,0,8791,0,,0.0,0.0
+Veendam,Groningen,rvo,854,18061,8105,0,8105,0,,0.0,0.0
+Veenendaal,Utrecht,rvo,1479,34614,8768,0,8768,0,,0.0,0.0
+Veere,Zeeland,rvo,1093,22268,9252,6376,270,2606,,28.6,11.7
+Veldhoven,Noord-Brabant,rvo,1242,29799,9631,0,9631,0,,0.0,0.0
+Velsen,Noord-Holland,rvo,1890,43572,22875,219,590,22066,,0.5,50.6
+Venlo,Limburg,rvo,2662,64349,27949,3760,5009,19180,,5.8,29.8
+Venray,Limburg,rvo,1208,26688,7790,837,6953,0,,3.1,0.0
+Vijfheerenlanden,Utrecht,rvo,1417,36708,13690,13166,0,524,,35.9,1.4
+Vlaardingen,Zuid-Holland,rvo,1544,25396,14089,162,0,13927,,0.6,54.8
+Vlieland,Friesland,rvo,52,1328,613,8,222,383,,0.6,28.8
+Vlissingen,Zeeland,rvo,1430,29452,14294,14262,32,0,,48.4,0.0
+Voerendaal,Limburg,rvo,376,8532,4347,0,4347,0,,0.0,0.0
+Voorschoten,Zuid-Holland,rvo,692,14225,8541,186,213,8142,,1.3,57.2
+Voorst,Gelderland,rvo,733,21664,9229,3069,3504,2656,,14.2,12.3
+Vught,Noord-Brabant,rvo,650,17066,7221,0,7221,0,,0.0,0.0
+Waadhoeke,Friesland,rvo,1672,37162,13837,13837,0,0,,37.2,0.0
+Waalre,Noord-Brabant,rvo,458,12618,4378,0,4378,0,,0.0,0.0
+Waalwijk,Noord-Brabant,rvo,1206,32526,12238,435,2846,8957,,1.3,27.5
+Waddinxveen,Zuid-Holland,rvo,704,16934,5887,3172,0,2715,,18.7,16.0
+Wageningen,Gelderland,rvo,1032,17009,6988,288,722,5978,,1.7,35.1
+Wassenaar,Zuid-Holland,rvo,821,18866,11456,109,1794,9553,,0.6,50.6
+Waterland,Noord-Holland,rvo,570,12330,5442,5097,0,345,,41.3,2.8
+Weert,Limburg,rvo,1345,31718,13798,0,13798,0,,0.0,0.0
+Weesp,Noord-Holland,rvo,593,10099,4001,333,0,3668,,3.3,36.3
+West Betuwe,Gelderland,rvo,1471,35951,14808,14808,0,0,,41.2,0.0
+West Maas en Waal,Gelderland,rvo,609,12808,5311,5311,0,0,,41.5,0.0
+Westerkwartier,Groningen,rvo,2054,48081,16080,6056,9874,150,,12.6,0.3
+Westerveld,Drenthe,rvo,723,18342,5846,0,5846,0,,0.0,0.0
+Westervoort,Gelderland,rvo,392,10016,1502,1502,0,0,,15.0,0.0
+Westerwolde,Groningen,rvo,947,21462,8802,338,8464,0,,1.6,0.0
+Westland,Zuid-Holland,rvo,2799,67263,21204,10355,4034,6815,,15.4,10.1
+Weststellingwerf,Friesland,rvo,900,21575,9427,1164,8263,0,,5.4,0.0
+Westvoorne,Zuid-Holland,rvo,461,11497,5055,1262,1358,2435,,11.0,21.2
+Wierden,Overijssel,rvo,671,16465,6052,0,6052,0,,0.0,0.0
+Wijchen,Gelderland,rvo,1220,28383,7193,2109,1177,3907,,7.4,13.8
+Wijdemeren,Noord-Holland,rvo,647,18931,8359,2696,4913,750,,14.2,4.0
+Wijk bij Duurstede,Utrecht,rvo,574,15895,3295,3295,0,0,,20.7,0.0
+Winterswijk,Gelderland,rvo,888,21687,11854,0,11854,0,,0.0,0.0
+Woensdrecht,Noord-Brabant,rvo,711,22981,7809,223,7194,392,,1.0,1.7
+Woerden,Utrecht,rvo,1311,30668,10436,10436,0,0,,34.0,0.0
+Wormerland,Noord-Holland,rvo,387,9601,3817,3817,0,0,,39.8,0.0
+Woudenberg,Utrecht,rvo,296,9336,3560,0,3560,0,,0.0,0.0
+Zaanstad,Noord-Holland,municipal_map,3837,83414,36635,,,,36635,,43.9
+Zaltbommel,Gelderland,rvo,811,18799,6140,6140,0,0,,32.7,0.0
+Zandvoort,Noord-Holland,rvo,528,8884,5616,0,5311,305,,0.0,3.4
+Zeewolde,Flevoland,rvo,604,15208,9,5,0,4,,0.0,0.0
+Zeist,Utrecht,rvo,1718,32671,18671,531,16042,2098,,1.6,6.4
+Zevenaar,Gelderland,rvo,1413,30603,11428,11320,108,0,,37.0,0.0
+Zoetermeer,Zuid-Holland,rvo,3045,56140,4804,4804,0,0,,8.6,0.0
+Zoeterwoude,Zuid-Holland,rvo,317,5760,1865,1865,0,0,,32.4,0.0
+Zuidplas,Zuid-Holland,rvo,966,26610,7814,6047,0,1767,,22.7,6.6
+Zundert,Noord-Brabant,rvo,577,17815,5505,0,5505,0,,0.0,0.0
+Zutphen,Gelderland,rvo,1389,29154,11159,1273,446,9440,,4.4,32.4
+Zwartewaterland,Overijssel,rvo,666,13911,4672,810,0,3862,,5.8,27.8
+Zwijndrecht,Zuid-Holland,rvo,940,24436,11742,11742,0,0,,48.1,0.0
+Zwolle,Overijssel,rvo,3364,68671,22393,22237,156,0,,32.4,0.0

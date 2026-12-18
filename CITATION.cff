@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Funderingsrisico per gemeente: panden van vóór 1970 op kwetsbare bodem (Foundation risk per Dutch municipality)"
+version: "1.0.0"
+date-released: "2026-12-18"
+authors:
+  - name: "HuisFeiten (BSI OÜ)"
+    email: "info@huisfeiten.nl"
+    website: "https://huisfeiten.nl/"
+license: CC-BY-4.0
+url: "https://huisfeiten.nl/funderingsrisico-per-gemeente"
+repository: "https://github.com/bertramsargla/funderingsrisico-per-gemeente"
+abstract: >-
+  Pre-1970 buildings per Dutch municipality (355, 2019 division), split by the
+  area class RVO assigns per six-position postcode: vulnerable soil, not
+  vulnerable, urban (unclassified), and municipal map (Rotterdam, Zaanstad,
+  which have no RVO class). Summed from 459,701 postcodes. An indication from
+  soil type and construction year, not an assessment of any building.
+keywords:
+  - fundering
+  - funderingsproblematiek
+  - foundation risk
+  - gemeente
+  - Netherlands
+  - BAG
+references:
+  - type: dataset
+    title: "Indicatieve aandachtsgebieden funderingsproblematiek"
+    authors:
+      - name: "Rijksdienst voor Ondernemend Nederland (RVO) / Ministerie van Economische Zaken"
+    url: "https://data.overheid.nl/dataset/11058-indicatieve-aandachtsgebieden-funderingsproblematiek"
+    year: 2017

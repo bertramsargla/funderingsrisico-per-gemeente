@@ -1,0 +1,52 @@
+{
+  "profile": "tabular-data-package",
+  "name": "funderingsrisico-per-gemeente",
+  "title": "Pre-1970 buildings on soil vulnerable to foundation problems, per Dutch municipality (Funderingsrisico per gemeente)",
+  "description": "Postcode-level open government data on areas of attention for foundation problems, summed per municipality: BAG buildings, buildings built before 1970, and pre-1970 buildings by RVO area class (vulnerable, not vulnerable, urban/unclassified, municipal map). Rotterdam and Zaanstad have no RVO class; their class columns are empty, not zero. An indication from soil type and construction year, not a statement about the foundation of any building.",
+  "version": "1.0.0",
+  "created": "2026-12-18",
+  "homepage": "https://huisfeiten.nl/funderingsrisico-per-gemeente",
+  "keywords": ["fundering", "funderingsproblematiek", "foundation risk", "pile foundations", "subsidence", "gemeente", "municipalities", "Netherlands", "BAG", "open data"],
+  "languages": ["nl", "en"],
+  "contributors": [
+    {"title": "HuisFeiten (BSI OÜ)", "role": "author", "email": "info@huisfeiten.nl", "path": "https://huisfeiten.nl/"}
+  ],
+  "licenses": [
+    {"name": "CC-BY-4.0", "title": "Creative Commons Attribution 4.0 International", "path": "https://creativecommons.org/licenses/by/4.0/"}
+  ],
+  "sources": [
+    {
+      "title": "Rijksdienst voor Ondernemend Nederland (RVO) / Ministerie van Economische Zaken: Indicatieve aandachtsgebieden funderingsproblematiek (edition 2017), via PDOK. Licence per the dataset record: Public Domain Mark 1.0; the PDOK service lists CC BY 4.0.",
+      "path": "https://data.overheid.nl/dataset/11058-indicatieve-aandachtsgebieden-funderingsproblematiek"
+    }
+  ],
+  "resources": [
+    {
+      "name": "funderingsrisico-gemeenten",
+      "path": "data/funderingsrisico-gemeenten.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "header": true, "quoteChar": "\""},
+      "schema": {
+        "primaryKey": ["municipality"],
+        "missingValues": [""],
+        "fields": [
+          {"name": "municipality", "type": "string", "title": "gemeente", "description": "Municipality name exactly as in the source. The source follows the municipal division of 2019 (355 municipalities, unchanged in 2020); later mergers are not applied.", "constraints": {"required": true, "unique": true}},
+          {"name": "province", "type": "string", "title": "provincie", "description": "Province name as in the source.", "constraints": {"required": true}},
+          {"name": "rvo_classification", "type": "string", "title": "rvo_indeling", "description": "'rvo': RVO assigns an area class to each postcode. 'municipal_map': RVO assigns no class and refers to the municipality's own, more detailed foundation map (Rotterdam and Zaanstad). For 'municipal_map' rows the class columns and pct_buildings_pre1970_vulnerable are empty: no class is known, which does not mean low risk.", "constraints": {"required": true, "enum": ["rvo", "municipal_map"]}},
+          {"name": "postcodes", "type": "integer", "title": "postcodes", "description": "Number of 6-position postcode areas in the municipality in the source.", "constraints": {"required": true, "minimum": 1}},
+          {"name": "buildings", "type": "integer", "title": "panden", "description": "BAG buildings (panden) in those postcodes. Buildings, not dwellings: an apartment block is one building; sheds and garages can be separate buildings.", "constraints": {"required": true, "minimum": 0}},
+          {"name": "buildings_pre1970", "type": "integer", "title": "panden_voor_1970", "description": "Buildings with a construction year before 1970.", "constraints": {"required": true, "minimum": 0}},
+          {"name": "pre1970_vulnerable_area", "type": "integer", "title": "voor_1970_kwetsbaar_gebied", "description": "Pre-1970 buildings in postcodes RVO classes as 'Kwetsbaar gebied' (dominant soil region: peat, river clay, marine clay, closed sea arms, tidal area). Empty for municipal_map rows."},
+          {"name": "pre1970_not_vulnerable_area", "type": "integer", "title": "voor_1970_niet_kwetsbaar_gebied", "description": "Pre-1970 buildings in postcodes classed 'Niet kwetsbaar gebied' (dunes, hill country, higher sandy soils, North Sea). Empty for municipal_map rows."},
+          {"name": "pre1970_urban_area", "type": "integer", "title": "voor_1970_stedelijk_gebied", "description": "Pre-1970 buildings in postcodes classed 'Stedelijk gebied': built-up area where RVO could not determine the soil class. Not classified, not low risk. Empty for municipal_map rows."},
+          {"name": "pre1970_municipal_map_area", "type": "integer", "title": "voor_1970_eigen_gemeentekaart", "description": "Pre-1970 buildings in postcodes classed 'Overig', where RVO refers to the municipality's own foundation map. Filled only for municipal_map rows."},
+          {"name": "pct_buildings_pre1970_vulnerable", "type": "number", "title": "aandeel_panden_voor_1970_kwetsbaar_pct", "description": "100 x pre1970_vulnerable_area / buildings, one decimal. The denominator is all buildings, not only pre-1970 buildings. Empty for municipal_map rows.", "constraints": {"minimum": 0, "maximum": 100}},
+          {"name": "pct_buildings_pre1970_unclassified", "type": "number", "title": "aandeel_panden_voor_1970_niet_ingedeeld_pct", "description": "100 x (pre1970_urban_area + pre1970_municipal_map_area) / buildings, one decimal. Pre-1970 buildings without an RVO soil class; read it next to pct_buildings_pre1970_vulnerable.", "constraints": {"required": true, "minimum": 0, "maximum": 100}}
+        ]
+      }
+    }
+  ]
+}
